@@ -1,16 +1,35 @@
-# add_to_cart_button
+# RainbowGlassButton
 
-A new Flutter project.
+A glossy, animated “rainbow glass” call‑to‑action button for Flutter. It features a rotating spectral halo, a luminous hairline outline on press, and a subtle concave surface—perfect for premium UI moments like checkout CTAs or hero sections.
 
-## Getting Started
+> **Tech stack**: Flutter (CustomPainter, BackdropFilter), animations with `AnimationController`, typography via `google_fonts`.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Inspiration
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+https://github.com/user-attachments/assets/0381e68e-4a8e-4a3c-8921-015705c8cb25
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## Preview
+
+
+https://github.com/user-attachments/assets/a053344f-fcec-4091-b2b3-dfdd53c81fc2
+
+
+
+---
+
+## Features
+
+* Rotating rainbow band with soft glow
+* Glass ring with backdrop blur and subtle border
+* Luminous hairline outline that hugs the button while pressed
+* Concave pill “surface” for tactile depth
+* ⚙Configurable dimensions, corner radius, and spacing
+* Clean separation via `CustomPainter` + Stateless/Stateful widgets
+
+---
+
+Design & implementation inspired by Alvish Baldha https://dribbble.com/shots/25117095%E2%80%A6. Built with ❤️ in Flutter.
